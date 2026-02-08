@@ -1,0 +1,11 @@
+<template>
+    <template if:true={iconUrl}>
+        <div class="icon-wrapper">
+            <img src={iconUrl} alt="Company Icon" class="company-icon" />
+        </div>
+    </template>
+
+    <template if:false={iconUrl}>
+        <p class="no-icon">No icon available</p>
+    </template>
+</template>

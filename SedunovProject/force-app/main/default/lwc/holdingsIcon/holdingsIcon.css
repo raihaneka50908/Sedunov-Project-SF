@@ -1,0 +1,16 @@
+.icon-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 8px;
+}
+
+.company-icon {
+    max-width: 120px;
+    max-height: 120px;
+    object-fit: contain;
+}
+
+.no-icon {
+    text-align: center;
+    color: #999;
+}
